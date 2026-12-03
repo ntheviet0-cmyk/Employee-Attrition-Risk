@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+xgboost>=2.0
+torch>=2.0
+torch-geometric>=2.5
+shap>=0.44
+dowhy>=0.11
+networkx>=3.0
+matplotlib>=3.8
+joblib>=1.3
